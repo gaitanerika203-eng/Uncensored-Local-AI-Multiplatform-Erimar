@@ -1,0 +1,9 @@
+{
+  "name": "@erimar/local-ai-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Authenticated loopback adapter from ERIMAR/REA clients to Uncensored Local AI's OpenAI-compatible API.",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}
